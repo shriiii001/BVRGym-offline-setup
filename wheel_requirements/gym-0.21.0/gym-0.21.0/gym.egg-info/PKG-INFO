@@ -1,0 +1,26 @@
+Metadata-Version: 2.4
+Name: gym
+Version: 0.21.0
+Summary: Gym: A universal API for reinforcement learning environments.
+Home-page: https://github.com/openai/gym
+Author: OpenAI
+Author-email: jkterry@umd.edu
+Classifier: Programming Language :: Python :: 3
+Classifier: Programming Language :: Python :: 3.6
+Classifier: Programming Language :: Python :: 3.7
+Classifier: Programming Language :: Python :: 3.8
+Classifier: Programming Language :: Python :: 3.9
+Requires-Python: >=3.6
+Requires-Dist: numpy>=1.18.0
+Requires-Dist: cloudpickle>=1.2.0
+Requires-Dist: importlib_metadata>=4.8.1; python_version < "3.8"
+Provides-Extra: nomujoco
+Provides-Extra: all
+Dynamic: author
+Dynamic: author-email
+Dynamic: classifier
+Dynamic: home-page
+Dynamic: provides-extra
+Dynamic: requires-dist
+Dynamic: requires-python
+Dynamic: summary
